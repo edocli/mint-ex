@@ -1,0 +1,13 @@
+name = "Otyacraft Engine Renewed"
+filename = "otyacraftengine-fabric-mc1.20.1-3.7.1-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uWLRcWS4/versions/GFSbGTnH/otyacraftengine-fabric-mc1.20.1-3.7.1-1.20.1.jar"
+hash-format = "sha512"
+hash = "f548e2f7374c336f260a803c6568084024f4d6e512afa0c8807ca9b37ccc4c87b1f96aa4473946ccf13c5254eead1adccf515be4659dd46d6a922ec5317c8213"
+
+[update]
+[update.modrinth]
+mod-id = "uWLRcWS4"
+version = "GFSbGTnH"

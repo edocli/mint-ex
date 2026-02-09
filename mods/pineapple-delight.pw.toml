@@ -1,0 +1,13 @@
+name = "Pineapple Delight"
+filename = "PineappleDelight-1.1.2-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8wXnuOvg/versions/nsJi7BzY/PineappleDelight-1.1.2-1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "77d2b74a394cce1dd3c89c40058200adc9e5eb7f96525a14512381493de37b6beb33e89cca2d39d38c94581fa5d84b27e1e23fd0b74d0aae5e3ebbbd18a64f65"
+
+[update]
+[update.modrinth]
+mod-id = "8wXnuOvg"
+version = "nsJi7BzY"

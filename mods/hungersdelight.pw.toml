@@ -1,0 +1,13 @@
+name = "Hunger's Delight"
+filename = "hungersdelight-0.1-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/W76AqSmv/versions/syjpt3zt/hungersdelight-0.1-1.20.1.jar"
+hash-format = "sha512"
+hash = "426eddf54ea5e6361b42aa08d642d74556a99aa929d1738ac91410fee9b404139017afa7d0462fa8dddbec756dcec55d7588f46c269ea6e404e809678a8ad929"
+
+[update]
+[update.modrinth]
+mod-id = "W76AqSmv"
+version = "syjpt3zt"

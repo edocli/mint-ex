@@ -1,0 +1,13 @@
+name = "Forcemaster (More RPG Classes)"
+filename = "forcemaster-class-mod-1.2.4-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K3yHebFL/versions/jPFXJMn9/forcemaster-class-mod-1.2.4-1.20.1.jar"
+hash-format = "sha512"
+hash = "f12be1706cdac04f48d91b0b7dd38bd139234fd73051ee6077a78baeae6a39b23e14c37b609aa4803fcced81a5242d42dfed0e3d6f6ae0f6f145e26ff5e71181"
+
+[update]
+[update.modrinth]
+mod-id = "K3yHebFL"
+version = "jPFXJMn9"

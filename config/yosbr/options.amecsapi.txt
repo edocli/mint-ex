@@ -1,0 +1,7 @@
+key_modifiers_key.socialInteractions:1,0,0
+key_modifiers_options.narrator:0,0,0
+key_modifiers_key.toms_storage.open_terminal:1,0,0
+key_modifiers_key.paraglider.paragliderSettings:1,0,0
+key_modifiers_key.plasmovoice.settings:1,0,0
+key_modifiers_iris.keybind.reload:1,0,0
+key_modifiers_iris.keybind.toggleShaders:1,0,0

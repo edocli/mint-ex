@@ -1,0 +1,13 @@
+name = "Elemental Wizards (More RPG Classes)"
+filename = "elemental_wizards_rpg-1.3.6-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PeZ4h4i0/versions/Av1joJWQ/elemental_wizards_rpg-1.3.6-1.20.1.jar"
+hash-format = "sha512"
+hash = "96cb08189945fea64041b4a53f00f7d56564c2455fd3fe8aa87fda6cb19a54ef36629ca82526809ec99f82784dbe4623c348daa17882f44eee417464220dd36e"
+
+[update]
+[update.modrinth]
+mod-id = "PeZ4h4i0"
+version = "Av1joJWQ"

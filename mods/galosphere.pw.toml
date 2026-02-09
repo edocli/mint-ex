@@ -1,0 +1,8 @@
+name = "Galosphere"
+filename = "Galosphere-1.20.1-1.4.1-patched-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://dl.0906.pm/mint-ex/v1.0.0-rc.2/mods/Galosphere-1.20.1-1.4.1-patched-Fabric.jar"
+hash-format = "sha256"
+hash = "3ce57d92ac4b2e2b5477e4d8ad2118b4fd0ed6d50d4c98ca0e0e3ea6f7b067eb"

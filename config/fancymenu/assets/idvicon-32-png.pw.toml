@@ -1,0 +1,8 @@
+name = "idvicon_32.png"
+filename = "idvicon_32.png"
+side = "client"
+
+[download]
+url = "https://dl.0906.pm/mint-ex/v1.0.0-rc.2/config/fancymenu/assets/idvicon_32.png"
+hash-format = "sha256"
+hash = "59803da99d3ccf92bbfa41df9a9494ae2f446aed74828a8538f0f9a6e74bd267"

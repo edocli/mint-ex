@@ -1,0 +1,13 @@
+name = "Iam Music Player Renewed"
+filename = "IMPR-fabric-3.23.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1XSEiZPP/versions/tuLsOmjh/IMPR-fabric-3.23.2-1.20.1.jar"
+hash-format = "sha512"
+hash = "caa1de1e5ca3ce193335689968276c8593f153d8703c83ec24db75729f2f7624daed00c2556db55fa365337e01373f53fc80a41947100b615bd4279b33d1edd1"
+
+[update]
+[update.modrinth]
+mod-id = "1XSEiZPP"
+version = "tuLsOmjh"

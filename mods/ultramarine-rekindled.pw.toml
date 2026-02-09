@@ -1,0 +1,13 @@
+name = "Ultramarine Rekindled"
+filename = "Ultramarine-0.5.1-snapshot.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "20d9434bc7860cddb23132b1fff13b2b9af95318"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6770740
+project-id = 1235524

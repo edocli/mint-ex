@@ -1,0 +1,13 @@
+name = "XaeroPlus"
+filename = "XaeroPlus-2.30.6+fabric-1.20.1-WM1.40.10-MM25.3.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EnPUzSTg/versions/zD3BzW4C/XaeroPlus-2.30.6%2Bfabric-1.20.1-WM1.40.10-MM25.3.9.jar"
+hash-format = "sha512"
+hash = "3316ad55230000f2497e6678d9af2ed7912bc17f420505523fbb75eea2c3d34e2987814152ea6d06ce1dff25fefa5f4fa68274fa742703ecb9b45279454d7de0"
+
+[update]
+[update.modrinth]
+mod-id = "EnPUzSTg"
+version = "zD3BzW4C"

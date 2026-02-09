@@ -1,0 +1,13 @@
+name = "Berserker (More RPG Classes)"
+filename = "berserker-class-mod-1.2.5-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8hqOZzxM/versions/eEF3gPGB/berserker-class-mod-1.2.5-1.20.1.jar"
+hash-format = "sha512"
+hash = "88e90757fb11daf204310e175d7503696916aaed6eefcc8cf1003e57c97b534abd286360a028be26b3f130054da352acc21781bba955ad5c2d16c68f5083e880"
+
+[update]
+[update.modrinth]
+mod-id = "8hqOZzxM"
+version = "eEF3gPGB"

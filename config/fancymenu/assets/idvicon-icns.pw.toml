@@ -1,0 +1,8 @@
+name = "idvicon.icns"
+filename = "idvicon.icns"
+side = "client"
+
+[download]
+url = "https://dl.0906.pm/mint-ex/v1.0.0-rc.2/config/fancymenu/assets/idvicon.icns"
+hash-format = "sha256"
+hash = "613b2322e78ac79247d0d81976bd7ddcb71ce95600976bd2559b706cbeb6c955"

@@ -1,0 +1,11 @@
+name = "mint-ex"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a028c26202d8ee38fe01c6c7d4e1d5cc361f1e4b83ef4a9d81af64d0ec5652eb"
+
+[versions]
+fabric = "0.18.4"
+minecraft = "1.20.1"

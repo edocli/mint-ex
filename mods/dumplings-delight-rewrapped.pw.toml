@@ -1,0 +1,13 @@
+name = "Dumplings Delight Rewrapped"
+filename = "DumplingsDelightRewrapped-1.20.1-1.3.0+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DqKMBArS/versions/fhqaCHuw/DumplingsDelightRewrapped-1.20.1-1.3.0%2Bfabric.jar"
+hash-format = "sha512"
+hash = "164e211dd051512cd012841f22f59a0f8d19f3f7f12adbc80279600d269652a83d9d5a5dd1fc6dd7cd3a85116d9158a794aa3003b25ceede3fb06d9671af5cfb"
+
+[update]
+[update.modrinth]
+mod-id = "DqKMBArS"
+version = "fhqaCHuw"
